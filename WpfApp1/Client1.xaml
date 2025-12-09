@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfApp1.Client1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Client1" Height="1080" Width="1440">
+    <Grid Background="#E5000000" Width="1440">
+        <Border HorizontalAlignment="Center" Height="564" Margin="0,87,0,0" VerticalAlignment="Top" Width="1408" >
+            <Border BorderBrush="Black" BorderThickness="1" Background="#FFFFD365" CornerRadius="40,40,40,40">
+                <TextBlock HorizontalAlignment="Left" Height="506" Margin="803,24,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="568" FontSize="58"><Run Text="Лучшее такси Санкт-Петербурга!"/><LineBreak/><Run Text="у нас САМЫЕ вежливые и доброжелательные таксисты"/></TextBlock>
+            </Border>
+        </Border>
+        <Border BorderBrush="#FFFFD365" BorderThickness="1" HorizontalAlignment="Center" Height="2" Margin="0,52,0,0" VerticalAlignment="Top" Width="1440" Background="#FFFFD365"/>
+        <Image Margin="31,0,1349,992" Source="/Car.png" Stretch="Fill"/>
+        <TextBlock HorizontalAlignment="Left" Margin="1024,10,0,0" TextWrapping="Wrap" Text="Леванович Артём" VerticalAlignment="Top" Height="33" Width="351" FontSize="28" TextAlignment="Center" FontFamily="Arial Black" Foreground="White"/>
+        <Border BorderBrush="#FF7E7E7E" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="191,0,0,0" VerticalAlignment="Top" Width="1"/>
+        <Border BorderBrush="#FF7E7E7E" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="310,0,0,0" VerticalAlignment="Top" Width="1"/>
+        <Border BorderBrush="#FF7E7E7E" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="446,0,0,0" VerticalAlignment="Top" Width="1"/>
+        <Border BorderBrush="#FF7E7E7E" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="639,0,0,0" VerticalAlignment="Top" Width="1"/>
+        <TextBlock HorizontalAlignment="Left" Margin="91,5,0,0" TextWrapping="Wrap" Text="HACH TAX" VerticalAlignment="Top" Height="42" Width="78" FontSize="18" TextAlignment="Center" FontFamily="Arial Black" Foreground="White"/>
+        <Image Margin="1375,5,16,992" Source="/Image5.png" Stretch="Fill"/>
+        <Image Margin="31,113,641,439" Source="/Image9.png" Stretch="Fill"/>
+        <Border HorizontalAlignment="Left" Height="178" Margin="419,718,0,0" VerticalAlignment="Top" Width="643" Background="#FFFFD365" CornerRadius="80,80,80,80" >
+            <Button Content="Заказать" FontSize="48" Background="{x:Null}" BorderBrush="{x:Null}" Click="Button_Click_2"/>
+
+        </Border>
+        <Button Content="Профиль" HorizontalAlignment="Left" Height="28" Margin="206,12,0,0" VerticalAlignment="Top" Width="92" Background="{x:Null}" BorderBrush="{x:Null}" Foreground="#B2FFFFFF" FontSize="18" Click="Button_Click"/>
+        <Button Content="Поездки" HorizontalAlignment="Left" Height="28" Margin="324,12,0,0" VerticalAlignment="Top" Width="108" Background="{x:Null}" BorderBrush="{x:Null}" Foreground="#B2FFFFFF" FontSize="18" Click="Button_Click_1"/>
+        <Button Content="Способы оплаты" HorizontalAlignment="Left" Height="28" Margin="453,12,0,0" VerticalAlignment="Top" Width="181" FontSize="18" Background="{x:Null}" BorderBrush="{x:Null}" Foreground="#B2FFFFFF" Click="Button_Click_3"/>
+
+    </Grid>
+</Window>
